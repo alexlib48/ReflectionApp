@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "dgSpecHash": "zMP+5IaWG2U=",
+  "success": true,
+  "projectFilePath": "/Users/libermanaleksandr/Projects/it_2/ReflectionApp/ReflectionApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/libermanaleksandr/.nuget/packages/avalonia/11.2.0/avalonia.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.angle.windows.natives/2.1.22045.20230930/avalonia.angle.windows.natives.2.1.22045.20230930.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.buildservices/0.0.29/avalonia.buildservices.0.0.29.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.desktop/11.2.0/avalonia.desktop.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.fonts.inter/11.2.0/avalonia.fonts.inter.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.freedesktop/11.2.0/avalonia.freedesktop.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.native/11.2.0/avalonia.native.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.remote.protocol/11.2.0/avalonia.remote.protocol.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.skia/11.2.0/avalonia.skia.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.themes.fluent/11.2.0/avalonia.themes.fluent.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.win32/11.2.0/avalonia.win32.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/avalonia.x11/11.2.0/avalonia.x11.11.2.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/harfbuzzsharp/7.3.0.2/harfbuzzsharp.7.3.0.2.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/harfbuzzsharp.nativeassets.linux/7.3.0.2/harfbuzzsharp.nativeassets.linux.7.3.0.2.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/harfbuzzsharp.nativeassets.macos/7.3.0.2/harfbuzzsharp.nativeassets.macos.7.3.0.2.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/harfbuzzsharp.nativeassets.webassembly/7.3.0.3-preview.2.2/harfbuzzsharp.nativeassets.webassembly.7.3.0.3-preview.2.2.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/harfbuzzsharp.nativeassets.win32/7.3.0.2/harfbuzzsharp.nativeassets.win32.7.3.0.2.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/microcom.runtime/0.11.0/microcom.runtime.0.11.0.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/skiasharp/2.88.8/skiasharp.2.88.8.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/skiasharp.nativeassets.linux/2.88.8/skiasharp.nativeassets.linux.2.88.8.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/skiasharp.nativeassets.macos/2.88.8/skiasharp.nativeassets.macos.2.88.8.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/skiasharp.nativeassets.webassembly/2.88.8/skiasharp.nativeassets.webassembly.2.88.8.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/skiasharp.nativeassets.win32/2.88.8/skiasharp.nativeassets.win32.2.88.8.nupkg.sha512",
+    "/Users/libermanaleksandr/.nuget/packages/tmds.dbus.protocol/0.20.0/tmds.dbus.protocol.0.20.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Tmds.DBus.Protocol' 0.20.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-xrw6-gwf8-vvr9",
+      "projectPath": "/Users/libermanaleksandr/Projects/it_2/ReflectionApp/ReflectionApp.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/libermanaleksandr/Projects/it_2/ReflectionApp/ReflectionApp.csproj",
+      "libraryId": "Tmds.DBus.Protocol",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

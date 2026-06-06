@@ -1,0 +1,99 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:ReflectionApp.ViewModels"
+        x:Class="ReflectionApp.Views.MainWindow"
+        Title="Рефлексия FileSystemApp"
+        Width="1000" Height="650"
+        WindowStartupLocation="CenterScreen">
+    <Window.DataContext>
+        <vm:ReflectionViewModel/>
+    </Window.DataContext>
+
+    <Grid RowDefinitions="Auto,*,*,Auto" Margin="10">
+        <!-- Ряд 0: Путь к DLL -->
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Путь к сборке:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <TextBox Text="{Binding DllPath}" Width="500" />
+            <Button Content="Загрузить" Command="{Binding LoadAssemblyCommand}" Margin="5,0,0,0"/>
+        </StackPanel>
+
+        <!-- Ряд 1: Классы | Конструкторы | Методы -->
+        <Grid Grid.Row="1" ColumnDefinitions="*,*,*" Margin="0,5">
+            <!-- Классы -->
+            <HeaderedContentControl Header="Классы" Grid.Column="0">
+                <ListBox ItemsSource="{Binding AvailableTypes}"
+                         SelectedItem="{Binding SelectedType}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" />
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </HeaderedContentControl>
+
+            <!-- Конструкторы -->
+            <HeaderedContentControl Header="Конструкторы" Grid.Column="1" Margin="5,0,0,0">
+                <ListBox ItemsSource="{Binding Constructors}"
+                         SelectedItem="{Binding SelectedConstructor}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" />
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </HeaderedContentControl>
+
+            <!-- Методы -->
+            <HeaderedContentControl Header="Методы" Grid.Column="2" Margin="5,0,0,0">
+                <ListBox ItemsSource="{Binding Methods}"
+                         SelectedItem="{Binding SelectedMethod}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" />
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </HeaderedContentControl>
+        </Grid>
+
+        <!-- Ряд 2: Параметры конструктора | Параметры метода -->
+        <Grid Grid.Row="2" ColumnDefinitions="*,*" Margin="0,5">
+            
+            <!-- Параметры конструктора (под конструкторами) -->
+            <HeaderedContentControl Header="Параметры конструктора" Grid.Column="0" Margin="5,0,5,0">
+                <ItemsControl ItemsSource="{Binding ConstructorParams}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Margin="2">
+                                <TextBlock Text="{Binding Name}" Width="80" VerticalAlignment="Center"/>
+                                <TextBlock Text="{Binding Type}" Width="70" VerticalAlignment="Center" Foreground="Gray" Margin="5,0"/>
+                                <TextBox Text="{Binding Value}" Width="120" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </HeaderedContentControl>
+            <!-- Параметры метода (под методами) -->
+            <HeaderedContentControl Header="Параметры метода" Grid.Column="1" Margin="5,0,0,0">
+                <ItemsControl ItemsSource="{Binding MethodParams}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Margin="2">
+                                <TextBlock Text="{Binding Name}" Width="80" VerticalAlignment="Center"/>
+                                <TextBlock Text="{Binding Type}" Width="70" VerticalAlignment="Center" Foreground="Gray" Margin="5,0"/>
+                                <TextBox Text="{Binding Value}" Width="120" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </HeaderedContentControl>
+        </Grid>
+
+        <!-- Ряд 3: Кнопка Выполнить и результат -->
+        <StackPanel Grid.Row="3" Orientation="Horizontal" Margin="0,10">
+            <Button Content="Выполнить" Command="{Binding ExecuteCommand}" Width="100" />
+            <TextBlock Text="Результат:" VerticalAlignment="Center" Margin="10,0,5,0"/>
+            <TextBox Text="{Binding Result}" IsReadOnly="True" Width="400" />
+        </StackPanel>
+    </Grid>
+</Window>
